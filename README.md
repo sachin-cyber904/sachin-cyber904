@@ -1,4 +1,4 @@
-# Hi, I'm Sachin Bhatt 👋
+# Hi, I'm Sachin Bhatt
 
 ### Software Engineer | Web, Android and AI
 
@@ -6,11 +6,11 @@ I build software for **Mind Power University**, including its ERP app, field-tra
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-1f6feb?style=for-the-badge&logo=googlechrome&logoColor=white)](https://sachin11portfoli.netlify.app/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/sachin-bhatt-004a3b34a) [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sachinbhatt865@gmail.com)
 
-🎯 **Open to internships** in software development and AI/ML
+**Open to internships** in software development and AI/ML
 
 ---
 
-## 🏛️ My work at Mind Power University
+## My work at Mind Power University
 
 **Web Developer Intern** · February 2026 to present
 
@@ -34,12 +34,12 @@ I build software for **Mind Power University**, including its ERP app, field-tra
 
 > The source code belongs to the university and is private. I'm happy to explain my work in an interview.
 
-## 🚀 Other projects
+## Other projects
 
 - **[Nirmaaan-AI](https://github.com/sachin-cyber904/Nirmaaan-AI)** (team project): finds missing hardhats, vests and masks in construction site videos. *YOLO, FastAPI, React*
 - **[OMR Evaluator](https://huggingface.co/spaces/Sachin11222/Automated_omr_evualator)**: reads answer sheets and calculates scores automatically. *Python, OpenCV*
 
-## 🛠️ Tech stack
+## Tech stack
 
 **Languages**<br>
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white) ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
