@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Sachin Bhatt 👋
 
-<!--
-**sachin-cyber904/sachin-cyber904** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a software engineer building web apps, Android apps and computer vision projects. I currently work on Mind Power University's digital platforms while studying B.Tech CSE (AI/ML).
 
-Here are some ideas to get you started:
+🎯 **Open to internships** in software development and AI/ML
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### What I've worked on
+- **[Nirmaaan-AI](https://github.com/sachin-cyber904/Nirmaaan-AI)** (team project): checks construction site videos for missing hardhats, vests and masks. *YOLO, FastAPI, React*
+- **[OMR Evaluator](https://huggingface.co/spaces/Sachin11222/Automated_omr_evualator)**: reads answer sheets and calculates scores automatically. *Python, OpenCV*
+- **MPU Track**: attendance and live location portal for a university field team. *React, Node.js, MySQL*
+
+### Skills
+- **Languages:** Python, JavaScript, PHP, C++
+- **Web:** React, Node.js, Bootstrap, Tailwind CSS
+- **Data and AI:** MySQL, Firebase, OpenCV
+
+### Connect
+[Portfolio](https://sachin11portfoli.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/sachin-bhatt-004a3b34a) · [Email](mailto:sachinbhatt865@gmail.com)
